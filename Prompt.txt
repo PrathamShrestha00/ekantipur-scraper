@@ -1,0 +1,8 @@
+-Create a basic Playwright Python skeleton script for web scraping.
+-@bash (83-125) 
+-Only 2 img url was not extracted even though they have same attribute data-src 
+@scraper.py (27-30) 
+-the article.normal is not inside div.catName but outside of the div.catName. Solve the catName out of the looop
+-Since there is no author selector in the website. but the author name is written inside caption section. can you separate it and put it in author section
+-Extract only top 5 articles instead of all
+-since harcoded title is not allowed and i need to extract title from the website through scraping. do you see any hardcoded data and not scraped data
